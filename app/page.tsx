@@ -28,7 +28,7 @@ export default function LandingPage() {
         </div>
       </header>
 
-      {/* Hero Section - The Hook */}
+      {/* Hero Section - The Hook (OMNICHANNEL UPDATE) */}
       <main className="flex-1 flex flex-col items-center justify-center text-center px-6 pt-24 pb-16">
         <div className="inline-flex items-center rounded-full border border-green-200 bg-green-50/50 px-4 py-1.5 text-sm font-medium text-green-700 mb-8 shadow-sm">
           <Zap className="h-4 w-4 mr-2 text-green-600" />
@@ -36,11 +36,12 @@ export default function LandingPage() {
         </div>
         
         <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight text-zinc-900 max-w-4xl mb-6 leading-[1.1]">
-          Turn Your WhatsApp Into A <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-emerald-500">Premium Storefront.</span>
+          One Premium Storefront. <br className="hidden md:block" /> 
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-emerald-500">Sell Everywhere.</span>
         </h1>
         
         <p className="text-lg md:text-xl text-zinc-600 max-w-2xl mb-10 leading-relaxed">
-          Stop losing sales to messy photo dumps and lost chats. Launch a professional, auto-updating catalog in under 2 minutes and let your customers order with zero friction.
+          Stop losing sales in Instagram DMs and messy photo dumps. Launch a professional catalog in 2 minutes, drop your link anywhere, and turn followers on any platform into paying customers.
         </p>
         
         <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
@@ -68,6 +69,7 @@ export default function LandingPage() {
           <p>Join 1,000+ ambitious brands scaling their sales.</p>
         </div>
       </main>
+
 
       {/* Value Proposition / Features Section */}
       <section id="features" className="bg-white py-24 px-6 border-t border-zinc-200">
